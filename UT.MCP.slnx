@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="01-DatabaseMCP/01-DatabaseMCP.csproj" />
+  <Project Path="02-LogAnalysisServer/02-LogAnalysisServer.csproj" />
+  <Project Path="03-ExternalApiServer/03-ExternalApiServer.csproj" />
+</Solution>

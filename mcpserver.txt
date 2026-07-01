@@ -1,0 +1,23 @@
+{
+	"servers": {
+		"shop-database": {
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"E:/Projects/UndergroundTrainings/MCP/01-DatabaseServer"
+			]
+		},
+		"log-analyzer": {
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"E:/Projects/UndergroundTrainings/MCP/02-LogAnalysisServer"
+			]
+		},
+		"external-api": {
+			"url": "http://localhost:3001/mcp"
+		}
+	}
+}

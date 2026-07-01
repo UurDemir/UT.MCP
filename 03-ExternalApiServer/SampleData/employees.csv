@@ -1,0 +1,31 @@
+Id,FullName,Department,Title,City,Salary,HireDate,IsActive
+1,Alice Johnson,Engineering,Senior Backend Developer,New York,85000,2019-03-15,true
+2,Bob Smith,Engineering,Frontend Developer,Chicago,72000,2020-07-01,true
+3,Charlie Brown,Engineering,DevOps Engineer,Los Angeles,90000,2018-11-20,true
+4,Diana Prince,Product,Product Manager,New York,95000,2017-05-10,true
+5,Ethan Hunt,Engineering,Junior Developer,Houston,48000,2023-01-15,true
+6,Fiona Green,Design,UX/UI Designer,New York,70000,2021-03-22,true
+7,George Miller,Engineering,Lead Developer,Chicago,110000,2016-08-05,true
+8,Hannah Davis,Human Resources,HR Specialist,New York,62000,2020-12-01,true
+9,Ian Cooper,Finance,Financial Analyst,Chicago,75000,2019-09-14,true
+10,Julia Roberts,Engineering,Mobile Developer,New York,80000,2021-06-30,true
+11,Kevin Hart,Engineering,Senior Backend Developer,Los Angeles,88000,2018-04-12,true
+12,Laura Wilson,Marketing,Marketing Specialist,New York,65000,2022-02-28,true
+13,Mike Turner,Engineering,Data Engineer,New York,92000,2020-10-19,true
+14,Nancy White,Design,Graphic Designer,Portland,58000,2022-08-08,true
+15,Oliver Stone,Engineering,Backend Developer,New York,78000,2021-11-03,true
+16,Patricia Lee,Human Resources,Recruiter,Chicago,60000,2023-03-27,true
+17,Quinn Adams,Engineering,QA Engineer,New York,68000,2020-05-18,true
+18,Rachel Green,Product,Product Owner,Los Angeles,85000,2019-07-22,true
+19,Steven Rogers,Engineering,Cloud Architect,New York,125000,2015-09-01,true
+20,Tina Turner,Finance,CFO Assistant,New York,80000,2018-01-15,true
+21,Umar Khan,Engineering,Junior Developer,Houston,45000,2024-01-08,true
+22,Victoria Adams,Marketing,Digital Marketing,Chicago,67000,2021-04-14,true
+23,Walter White,Engineering,Security Engineer,New York,98000,2017-12-05,true
+24,Xena Brooks,Design,Product Designer,New York,74000,2022-09-19,true
+25,Yvonne Clark,Engineering,Principal Engineer,New York,140000,2013-06-17,true
+26,Zoe Williams,Human Resources,HR Manager,New York,88000,2017-03-30,true
+27,Aaron Mitchell,Engineering,Backend Developer,Seattle,72000,2021-08-11,false
+28,Bella Thompson,Product,Business Analyst,Chicago,76000,2020-02-25,true
+29,Carl Anderson,Engineering,ML Engineer,New York,105000,2019-11-04,true
+30,Diana Evans,Finance,Accountant,New York,62000,2022-06-13,true
